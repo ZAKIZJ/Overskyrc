@@ -1,0 +1,4 @@
+interface:
+  display_name: "Overskyrc"
+  short_description: "按机型与手边零件核对协议、供电和接口，定位武汉飞翼天模型的淘宝商品与规格"
+  default_prompt: "用 $overskyrc 帮我选轻型固定翼的接收机和舵机，先问清现有设备，再给淘宝选项。"
