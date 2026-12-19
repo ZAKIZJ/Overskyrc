@@ -1,4 +1,8 @@
 'use strict';
+const {findOfly}=require('./ofly.cjs');
+const {feedback}=require('./feedback.cjs');
+const {support}=require('./support.cjs');
+const {detail,sellerNote,photoWarning}=require('./details.cjs');
 const {stores,products}=require('../assets/international.json');
 // Model codes, links and pasted product names are not the language of the request.
 function chinese(input,language){
@@ -36,10 +40,22 @@ function international(input){
   const links=matched.map(([model,url])=>({displayTitle:'Dronetrex · '+model,url,type:'product'}));
   const add=name=>links.push({displayTitle:name,url:stores[name],type:'store'});
   if(!matched.length){add('Overskyrc');add('Dronetrex');}
-  add('Ofly RC Store');
-  const note=matched.length?'Check the exact variant, protocol and connector before buying.':'Store links only. Please confirm the exact model and variant with the seller.';
+  const advice=/\b\d{12,20}\b/.test(text)?null:support(text)||detail(text);
+  if(advice&&!advice.id)return {state:'clarify',channel:'international',answer:advice.answer,items:[]};
+  const ofly=findOfly(advice?[advice.id,advice.option].filter(Boolean).join(' '):text);
+  if(ofly[0]?.clarify)return {state:'clarify',channel:'international',answer:ofly[0].clarify,items:[]};
+  if(ofly[0]?.unavailable){
+    add('Ofly RC Store');
+    return {state:'unavailable',channel:'international',answer:ofly[0].option+' was unavailable at the last check. Ask Ofly RC Store about restocking. Do not substitute another option.',items:links,shop:stores['Ofly RC Store']};
+  }
+  if(ofly.length)links.unshift(...ofly);else add('Ofly RC Store');
+  const note=ofly.length?(ofly[0].option?'Confirm the highlighted option against the label before buying. If none is highlighted, refresh once. If missing or different, check with the seller before ordering. Availability and selection may vary by destination or app.':'Ofly product page only. Confirm the exact option before buying.'):matched.length?'Check the exact variant, protocol and connector before buying.':'Store links only. Please confirm the exact model and variant with the seller.';
+  if(ofly[0]?.regionLimited)return {state:'candidate',channel:'international',
+    answer:'We could not verify the selected option for the tested delivery destination. Check availability for your destination and confirm the highlighted option with Ofly RC Store before buying.',
+    items:links,shop:stores['Ofly RC Store']};
   const safety=/PA030120/.test(s)?' PA030120 requires 3.0–4.2 V. Do not connect directly to 5 V.':'';
-  return {state:matched.length?'candidate':'store',channel:'international',answer:note+safety,
+  return {state:ofly.length||matched.length?'candidate':'store',channel:'international',answer:(advice?.answer?advice.answer+' ':'')+note+safety+(advice?'':photoWarning(ofly[0])+sellerNote(input,ofly[0]))+feedback(input,ofly[0]?.id),
+    ...(advice?.image&&advice.id===ofly[0]?.id?{image:advice.image}:{}),
     items:links,shop:stores['Ofly RC Store']};
 }
 module.exports={chinese,international};

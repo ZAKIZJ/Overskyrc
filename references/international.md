@@ -1,8 +1,12 @@
 # International shopping links
 
-For a non-Chinese shopping question, give the matching independent product link below and [Ofly RC Store](https://www.aliexpress.com/store/1101528380) on AliExpress. The AliExpress URL is the storefront, not a specific variant. Do not construct item URLs or promise availability.
+## Ofly RC Store shipping on AliExpress
 
-If there is no confirmed match, offer [Overskyrc](https://www.overskyrc.com/) and [Dronetrex](https://www.dronetrex.com/) as official store entry points plus the Ofly RC Store link. Ask for the model and suffix. Do not substitute SR3X or D+ for a general RX42E request. Do not treat an FR7018T-X as FR7018T. Confirm protocol, board revision and connector before recommending a purchase.
+Use this store guidance only for pre-sale delivery questions. Keep the service names in English in every language. Ordinary items generally use AliExpress Standard Shipping. Batteries use Seller’s Shipping. Both have an estimated delivery window of 13–19 days. Check the selected destination at checkout for availability, method, cost and dates. Never promise arrival, quote a fixed fee, or apply this estimate to an existing order or an independent website. A charger or a battery connector sold alone is an accessory. Confirm mixed orders with the seller. A blocked destination takes precedence over this estimate.
+
+For a non-Chinese shopping question, give the matching independent product link below and [Ofly RC Store](https://www.aliexpress.com/store/1101528380) on AliExpress. Search the [Ofly item and SKU directory](ofly.md) for the model or exact item number. Use the full direct link in place of the storefront when every requested attribute matches. Include the exact option and ask buyers to verify the highlighted selection. Do not reconstruct, shorten or translate the URL. Storefront only if no item is confirmed.
+
+If there is no confirmed independent site match, offer [Overskyrc](https://www.overskyrc.com/) and [Dronetrex](https://www.dronetrex.com/) as official store entry points alongside the best confirmed Ofly link. Ask what the buyer is building or request a photo of the connector. Preserve any model suffix the buyer volunteered. Do not substitute SR3X or D+ for a general RX42E request. Do not treat an FR7018T-X as FR7018T. Confirm protocol, board revision and connector before recommending a purchase.
 
 ## Dronetrex product pages
 

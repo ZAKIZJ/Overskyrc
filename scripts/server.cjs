@@ -15,7 +15,7 @@ function handle(req){
   if(id===undefined)return null;
   if(method==='initialize'){
     const versions=['2025-11-25','2025-06-18','2025-03-26','2024-11-05'];
-    return ok({protocolVersion:versions.includes(params?.protocolVersion)?params.protocolVersion:versions[0],capabilities:{tools:{}},serverInfo:{name:'overskyrc',version:'1.4.0'}});
+    return ok({protocolVersion:versions.includes(params?.protocolVersion)?params.protocolVersion:versions[0],capabilities:{tools:{}},serverInfo:{name:'overskyrc',version:'1.5.0'}});
   }
   if(method==='ping')return ok({});
   if(method==='tools/list')return ok({tools:[tool]});

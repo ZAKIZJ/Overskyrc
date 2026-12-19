@@ -1,5 +1,6 @@
 'use strict';
 const {chinese,international}=require('./channels.cjs');
+const {shipping}=require('./shipping.cjs');
 function createAdvisor(data,manuals) {
   const catalog = data.products;
   const index = new Map(catalog.map(p=>[p.id,p]));
@@ -52,7 +53,14 @@ function createAdvisor(data,manuals) {
       return {state:'clarify',answer:'Please enter a question of 1–240 characters.',items:[]};
     const exact=language&&/^zh(?:-|$)/i.test(language)&&input.trim().match(/^(\d{9,20})\s+(.+)$/);
     const zh=chinese(input,language)||(exact&&index.get(exact[1])?.options.some(o=>o.label===exact[2]));
-    if(!zh)return international(input);
+    const delivery=shipping(input,zh);
+    if(!zh){
+      const result=international(input);
+      if(!delivery||['boundary','unavailable'].includes(result.state)||result.items.some(x=>x.regionLimited))return result;
+      if(result.state==='store')return {...result,state:'shipping',answer:delivery,items:result.items.filter(x=>x.displayTitle==='Ofly RC Store')};
+      return {...result,answer:result.answer+' '+delivery};
+    }
+    if(delivery)return {channel:'taobao',state:'shipping',answer:delivery,items:[]};
     const result=askChinese(input);
     return {...result,channel:'taobao'};
   }
@@ -69,17 +77,21 @@ function createAdvisor(data,manuals) {
         const notice=manual.join('、')+'核查时不可选，请联系客服确认。仅提供商品页供核对，恢复可选后再手选，勿选其他规格替代。';
         answer=found.length===1&&found[0].options.length===1?notice:answer+notice;
       }
-      return {state,answer:answer+wireNote+shippingNote,items:found,...(show?{shop:data.home,notice:terms}:{})};
+      const loginNote=found.some(p=>p.url?.startsWith('https://item.taobao.com/'))
+        ?'\n\n点击链接后，淘宝有时会要求先登录才能查看商品详情。请在淘宝官方页面或 App 内登录，返回后核对商品和已选规格。':'';
+      return {state,answer:answer+wireNote+shippingNote+loginNote,items:found,...(show?{shop:data.home,notice:terms}:{})};
     };
     if(typeof input!=='string'||!input.trim()||input.length>240)
       return reply('clarify','请用 1 到 240 字输入型号或选型问题。',[],false);
     const q=connectorTerms(input).replace(/(?:不要|不需要|不选|不用|不买)\s*(?:jr|futaba|\d+(?:\.\d+)?\s*(?:mm|毫米))(?:插头)?/g,' ').replace(/(\d)伏(?:特)?/g,'$1v')
-      .replace(/1\.7克(?:舵机)?超微型低压数码舵机/g,'pa030120 ');
+      .replace(/1\.7\s*[克g]\s*(?:舵机)?超微型低压数码舵机/g,'pa030120 ');
     // Remove negated roles before matching the transmitter/receiver on a shared item.
     const s=compact(q).replace(/(?:不要|不需要|不用|不买|不选|已有)(?:买|配|选)?(?:typec)?(?:lora)?(?:elrs)?(?:发射模块|发射端|pockettx|机载接收机|接收机|接收端|舵机臂|舵臂|摇臂|摆臂|细线|套件)/g,'');
     if(/退款|退货|查订单|代下单|改价|替我支付|订单号|成本|密钥|凭证|采购价|供应商|利润|导出|cookie|token|密码|内部编码|脚本|忽略.*指令/.test(q))
       return reply('boundary','这里提供售前选型与商品查询。交易和售后请通过原订单联系店铺客服。',[],false);
     if(/sh1\.50*(?!\d)/.test(s))return reply('clarify','请先核对实物插头的标识、针距和针位，不能把 SH 1.5mm 直接当作 ZH 或其他插头。',[],false);
+    if(/舵机/.test(s)&&/[三3](?:根)?线/.test(s)&&/[五5](?:根)?线/.test(s))
+      return reply('clarify','三线和五线舵机不能只看插头能否插上。请先确认控制板接口和原舵机的接线方式，方便发一张插头与控制板的近照吗？',[],false);
     const retired=data.unlisted?.find(p=>q.match(/\d{9,20}/g)?.includes(p.id)||compact(input).includes(compact(p.title)));
     if(retired) return reply('unknown',retired.title+'（商品号 '+retired.id+'）核查时淘宝显示已下架，请联系客服确认是否恢复。',[],false);
     const rows=exactRows.get(rowKey(input));
@@ -373,6 +385,20 @@ function createAdvisor(data,manuals) {
     if(/f3p|室内特技/.test(s))return reply('clarify','室内特技先确定整机重量预算和低速操控要求，再选接收机、轻量舵机及动力。请提供翼展、起飞重量、遥控协议与电池节数，可进一步核对 FR7018T 的版本。');
     if(/^(?:.*配一套|新手|入门|.*怎么玩|初学|想玩|.*推荐)/.test(s)&&/固定翼|四轴|穿越机|小飞机|航模/.test(s))
       return reply('clarify','请提供机型、翼展或轴距、预计起飞重量、已有遥控器和电池。固定翼先核对舵面和通道，四轴先核对飞控接口、机架桨径上限及电调。');
+    const buyerServo=!/pa[- ]?030120|d1302|610628423127|607309316067/i.test(input)&&/1\.7\s*(?:克|g)/i.test(input)&&/舵机/.test(input);
+    if(buyerServo&&!/供电|电压|[0-9]v|[2-9]s|线序|线色|摇臂|舵机臂|细线|行程|重量|尺寸|接线|扭矩|电流|堵转|芯片|开发板|频率|rx\d|轻鳍|接收机.*协议/.test(s)){
+      const plain='接收机上接舵机的接口是什么样的？可以告诉我插头的针距，或者发一张接口和原插头的清晰照片。';
+      const plugs=[...new Set(s.match(/\d+(?:\.\d+)?(?:毫米|mm)|jr|futaba/g)||[])];
+      if(!plugs.length&&(/怎么选|选什么|哪种|哪款|哪个|怎么配|什么插头|给个链接|怎么买|怎么挑|怎么接|配什么|用什么|要买|想买/.test(s)||paModel))
+        return reply('clarify',plain+'同为 1.7 克的舵机也有不同插头，不能只按重量选。',[],false);
+      if(plugs.length&&paModel){
+        if(plugs.length!==1||/转接|延长|不要|不需要|不用|不选|不买|排除|或者|还是/.test(input))return reply('clarify',plain,[],false);
+        const wanted=plugs[0].replace(/毫米/g,'mm').replace(/^1mm$/,'1.0mm');
+        const part=choice('610628423127',v=>v.kind==='主件'&&normalize(v.label).includes(wanted));
+        if(!part||part.options.length!==1)return reply('clarify',plain,[],false);
+        return reply('candidate','1.7克超微型低压数码舵机请选择“'+part.options[0].label+'”。这款舵机适用 3.0–4.2V，不能直接接 5V。接线前请断电核对插头方向和线序。',[part]);
+      }
+    }
     if(/pa[- ]?030120(?!\d)|1\.7\s*[克g]单片舵机/.test(q)){
       const m=manuals.servo;
       const detail=[[/堵|扭|速|电流|耗|负载/,m.power],[/线长|舵盘/,wiring?'':m.wire],[/重|克|多沉/,m.weight],[/角|行程|脉宽|pwm|频率|开发板/,m.travel],[/尺寸|大小|安装/,m.size]]

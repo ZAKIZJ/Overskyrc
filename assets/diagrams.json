@@ -1,0 +1,325 @@
+{
+  "1005013698300451": [
+    {
+      "subject": "torque and dimensions",
+      "alt": "The D30T MG-HV chart lists 4.8 g including the signal wire, 20 × 8 × 17.4 mm. At 8.4 V it shows 1.82 kgf·cm and 0.038 s per 60°. Check the actual revision and plug.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S0eccb79c5f3e4370b4848b8351e59949f.png"
+    }
+  ],
+  "1005004511720442": [
+    {
+      "subject": "brushless controller pads",
+      "alt": "The V2.0 underside photo marks a connection for an external brushless speed controller. The signal, positive and negative markings belong only to the board shown. Check the revision before wiring.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8b52888a105647e6938abf1d47b1a385j.jpg_960x960q75.jpg_.avif",
+      "scope": "AR3201 V2.0 underside only"
+    }
+  ],
+  "1005006319224618": [
+    {
+      "subject": "sample weight",
+      "alt": "The RX32M V3 sample board with antenna reads 0.41 g on the scale. This is one sample. The protocol and weight of other versions cannot be inferred.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd09c272021fd45d1ad80967dfcc86f2df.jpg_960x960q75.jpg_.avif"
+    }
+  ],
+  "1005008984228053": [
+    {
+      "subject": "sample weight",
+      "alt": "The title says 2.2 g. The sample with leads and a small white plug reads 2.77 g. This does not establish the weight of the JR version or any specific travel option.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc0bb832f21eb4030981c382d952a5ec7a.jpg_960x960q75.jpg_.avif"
+    }
+  ],
+  "1005003626509492": [
+    {
+      "subject": "red props",
+      "alt": "Two options share the same name. Photos show red and black props. This photo shows red props. Ask the seller to confirm color, motor type and lead length before ordering.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H92e47dd23ea34bbebad9efea08f89f19H.jpg_960x960q75.jpg_.avif",
+      "option": "2 motors 2 props",
+      "conflict": true
+    },
+    {
+      "subject": "black props",
+      "alt": "Two options share the same name. Photos show red and black props. This photo shows black props. Ask the seller to confirm color, motor type and lead length before ordering.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Hdcf0824285e3461783604fd1815a4883w.jpg_960x960q75.jpg_.avif",
+      "option": "2 motors 2 props",
+      "conflict": true
+    }
+  ],
+  "1005002831190689": [
+    {
+      "subject": "package",
+      "option": "5 pairs plug",
+      "alt": "Photo lists five pairs of 2.0 mm 3P connectors plus 1.0 mm heat shrink. The smaller size is for the tubing."
+    }
+  ],
+  "1005002097301499": [
+    {
+      "subject": "1.0",
+      "alt": "The 1.0 mm photo labels the three-pin connector. Forward and reverse use the same photo. Verify the selected direction separately.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S17e766ada66d4b94a8ae024a55aec55aY.jpg_960x960q75.jpg_.avif"
+    },
+    {
+      "subject": "1.5",
+      "alt": "The connector photo says 1.5 mm 3P. It cannot establish rotation direction.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scff0d71712e0479aac9fae0b34f772e30.jpg_960x960q75.jpg_.avif"
+    },
+    {
+      "subject": "1.25",
+      "alt": "The forward option photo marks a 1.25 mm three-pin plug. Verify the metal terminals and housing.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S852ca1c0102343b58b6eca656de83471q.jpg_960x960q75.jpg_.avif",
+      "option": "with 1.25mm forward"
+    },
+    {
+      "subject": "conflict",
+      "option": "with 1.25mm reverse",
+      "conflict": true,
+      "alt": "The 1.25 mm reverse option photo labels a 1.5 mm connector. Confirm the socket and actual supplied plug with the seller. Do not order by the picture alone."
+    },
+    {
+      "subject": "JR",
+      "alt": "This picture shows the JR plug. Confirm forward versus reverse separately.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1ff343609278456ead7905316d38468dN.jpg_960x960q75.jpg_.avif"
+    }
+  ],
+  "1005005882830790": [
+    {
+      "subject": "1mm",
+      "alt": "The 1.25 mm 2-pin female lead is for the 1S battery. The 1.0 mm 3-pin plug goes to the receiver. The 2.0 mm 3-pin socket goes to the brushless motor.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf0af29429e0e4c5f937908892fde4408h.jpg_960x960q75.jpg_.avif",
+      "option": "ESC with 1mm 1.25mm"
+    },
+    {
+      "subject": "1.25mm",
+      "alt": "The 1.25 mm 2-pin female lead is for the 1S battery. The 1.25 mm 3-pin plug goes to the receiver. The 2.0 mm 3-pin socket goes to the brushless motor.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf92b5d55922c455baa1b691f23892839j.jpg_960x960q75.jpg_.avif",
+      "option": "ESC with 1.25mm 3P"
+    }
+  ],
+  "1005004864102533": [
+    {
+      "subject": "connector",
+      "alt": "The image lists 2.0 mm but its arrow says 1.5 mm. Both are listed in the description. Confirm the supplied three-pin plug by photo with the seller.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf9bb742dd4ed4e60809c648e4c3c8902o.jpg_960x960q75.jpg_.avif",
+      "option": "motorPropSaverMount",
+      "conflict": true
+    }
+  ],
+  "1005002986376987": [
+    {
+      "subject": "dimensions",
+      "alt": "The seller lists 22.9 × 12 × 22.5 mm. The photo labels 21.8 mm and 32 mm along different spans. Do not assume either is the mounting hole spacing. Confirm the mounting drawing.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Hded8f9b8a5444aca8a72c3d42ebebb0cW.jpg_960x960q75.jpg_.avif"
+    }
+  ],
+  "1005002973104855": [
+    {
+      "subject": "accessory",
+      "alt": "Signal expander is a separate accessory, not a servo. The selected image shows an inline module and cable.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/He1085d36214c4d2d94fad8ebeb47dbf9o.jpg_960x960q75.jpg_.avif",
+      "option": "Signal expander"
+    },
+    {
+      "subject": "connector",
+      "alt": "Top to bottom: 1.25 mm, 1.0 mm, and a shared JR or Futaba example. Check the connector housing separately.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Hb8e217e8a1734c0795f56eb26d75074eY.jpg_960x960q75.jpg_.avif"
+    }
+  ],
+  "1005007348509584": [
+    {
+      "subject": "adapter",
+      "alt": "Four 10 cm leads. The photo labels ZH 1.5 mm female to standard JR male. Verify the actual terminal and pin order.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S22d3398f23184378a7ccc7164b9273c7w.png_960x960.png_.avif",
+      "option": "Standard JR Male"
+    },
+    {
+      "subject": "adapter",
+      "alt": "Four 10 cm leads. The photo labels ZH 1.5 mm three-pin male to standard Futaba type female. Verify the actual terminal and pin order.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S45a4422ce8f345699a014a8131be3a5eC.png_960x960.png_.avif",
+      "option": "Futaba Type Female"
+    }
+  ],
+  "1005001713611677": [
+    {
+      "subject": "PH2",
+      "scope": "RX telem plugs PH2 and RX with plugs PH2.0 only",
+      "alt": "Both PH2 options use the same photo. It labels the PH2.0 power plug and 2.0 mm three-pin motor socket and mating plug. Only the option text confirms telemetry. These are not the servo sockets."
+    }
+  ],
+  "1005010522278784": [
+    {
+      "subject": "banana",
+      "option": "with JR 2.0mm plugs",
+      "alt": "The image labels 2.0 mm male and female banana connectors for the motor. Confirm the battery lead separately.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7b71651df36f47ea87bede3a828de0b8G.jpg_960x960q75.jpg_.avif"
+    },
+    {
+      "subject": "XT30",
+      "option": "with JR 2.0mm XT30",
+      "alt": "This option photo labels an XT30 male battery plug and 2.0 mm motor banana plugs. The generic description mentions red JST. Confirm the selected package and polarity before purchase.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6dc14b31200140b6b2ab15d7a2d11783g.jpg_960x960q75.jpg_.avif"
+    }
+  ],
+  "1005005105829443": [
+    {
+      "subject": "dimensions",
+      "scope": "RCD3013M bare converter only",
+      "alt": "The converter measures 48 × 15 × 6.13 mm and weighs 3.6 g. The photo labels VIDEO, AUDIO, GND, GND and +5V. Confirm the actual board and pin orientation before connecting.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1d6c2997382c4611898fd025bd30c8dbP.jpg?has_lang=1&ver=1_960x960q75.jpg_.avif"
+    },
+    {
+      "subject": "adapter",
+      "scope": "RCD3013M and included adapter cable",
+      "alt": "The board has a Mini HDMI male plug. The adapter has Mini HDMI female at the board end and Micro HDMI male at the camera end. Check your camera socket and video output. The illustrated pin header has 2.54 mm pitch.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S947ec01b1dfe44338f906413a6bb6f18p.jpg?has_lang=1&ver=1_960x960q75.jpg_.avif"
+    }
+  ],
+  "1005001674141725": [
+    {
+      "subject": "frame",
+      "scope": "Frame motors props only",
+      "alt": "The image lists a frame, camera mount, two canopies, four orange and four blue props, and a prop removal tool. Four motors are pictured. The photo does not establish inclusion of a flight controller or video transmitter.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S05b2f6587139461bb90ee9957a3e5fa65.jpg_960x960q75.jpg_.avif",
+      "option": "Frame motors props"
+    },
+    {
+      "subject": "controller",
+      "scope": "FrSky D8 board only, not the VTX or frame package",
+      "alt": "The board photo labels four 1.25 mm two-pin brushed motor connectors and a 51005 female power connector with leads. Confirm the actual board revision.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S19857a684de84996a0eb00a591d64a50g.jpg_960x960q75.jpg_.avif",
+      "option": "F3 FrSky D8"
+    }
+  ],
+  "1005002099400253": [
+    {
+      "subject": "comparison",
+      "scope": "9 mm travel linear servo only",
+      "alt": "The upper servo is labeled Left Side and the lower one Right Side. Match the L or R board marking and lead exit, then check the plug separately.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Hdd39657265bc447b85787f727c90a343x.jpg_960x960q75.jpg_.avif"
+    },
+    {
+      "subject": "left",
+      "scope": "1.25 mm only",
+      "alt": "The close-up shows L near the lead exit, one left servo with a 1.25 mm plug.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H3d01eec8fe8b443684787dc866f140a0o.jpg_960x960q75.jpg_.avif",
+      "option": "Left servo 1.25mm"
+    },
+    {
+      "subject": "right",
+      "scope": "1.25 mm only",
+      "alt": "The close-up shows R near the lead exit, one right servo with a 1.25 mm plug.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H707a624ce6804949ad1852770e13d7e8b.jpg_960x960q75.jpg_.avif",
+      "option": "right servo 1.25mm"
+    },
+    {
+      "subject": "pair",
+      "scope": "1.25 mm pair only",
+      "alt": "The pair option shows two mirrored servos. The 1.25 mm plug size comes from the selected option.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H3fb0d38860c549d09638f2220acce61bc.jpg_960x960q75.jpg_.avif",
+      "option": "servo pair 1.25mm"
+    }
+  ],
+  "1005001553662273": [
+    {
+      "subject": "ports",
+      "scope": "Ma-RX42-X V2.30 in the MX-PG02 diagram only. Antenna drawn to the right.",
+      "alt": "Port 1 AIL below, Port 2 ELE above, Port 3 RUD upper left and MBUS/THR lower left. Confirm firmware output mode and silkscreen. Not a diagram for RX42E."
+    }
+  ],
+  "1005002009090621": [
+    {
+      "subject": "cover",
+      "scope": "1.9 g servo, shared cover only",
+      "alt": "The cover names A600, K100, K110, K123, K124 and V977. It does not identify the supplied connector. Confirm the specific plug and case clearance."
+    }
+  ],
+  "1005003028774204": [
+    {
+      "subject": "pins",
+      "option": "2P male 5pcs",
+      "alt": "1.27 mm 2P male round connector. The option is a five-pack. Check the selected option photo, not the video cover.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H42252f4c760445cc921ea8c82127f735E.jpg_960x960q75.jpg_.avif"
+    },
+    {
+      "subject": "pins",
+      "option": "3P female 5pcs",
+      "alt": "1.27 mm 3P female round connector. The option is a five-pack. Check the selected option photo, not the video cover.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Hcb65e6cff5bf48a59567b282257a95d3A.jpg_960x960q75.jpg_.avif"
+    },
+    {
+      "subject": "pins",
+      "option": "2P female 5pcs",
+      "alt": "1.27 mm 2P female round connector. The option is a five-pack. Check the selected option photo, not the video cover."
+    },
+    {
+      "subject": "pins",
+      "option": "3P male 5pcs",
+      "alt": "1.27 mm 3P male round connector. The option is a five-pack. Check the selected option photo, not the video cover.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Hb0deef7e2e7e4023bd3bce847d3d501fg.jpg_960x960q75.jpg_.avif"
+    }
+  ],
+  "1005013636089110": [
+    {
+      "subject": "adapter",
+      "option": "SH1.25mmFe JRFemale",
+      "alt": "The option abbreviation is ambiguous. The photo labels the 1.25 mm end male and the JR end female. Confirm both by photo with the seller. Image shows four leads, 10 cm each.",
+      "conflict": true,
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3b57ce16b3444aed841ab7989cd4937aA.png_960x960.png_.avif"
+    },
+    {
+      "subject": "adapter",
+      "option": "SH1.25mmFemaleJRMale",
+      "alt": "The photo says JST 1.25 female to JR male, while the option says SH1.25. Verify the housing. Image shows four leads, 10 cm each.",
+      "conflict": true,
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S61e720dcdb824ec3abd7a131d86bf8ddc.png_960x960.png_.avif"
+    },
+    {
+      "subject": "adapter",
+      "option": "JST1.0mmMaleJRFemale",
+      "alt": "One of two identical labels. Photo shows JST 1.0 male to JR female. Image shows four leads, 10 cm each.",
+      "conflict": true,
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2cfb9ed07a7345ddbb56c94e4d3e77ado.png_960x960.png_.avif"
+    },
+    {
+      "subject": "adapter",
+      "option": "JST1.0mmMaleJRFemale",
+      "alt": "One of two identical labels. Photo shows JST 1.0 female to JR male. Image shows four leads, 10 cm each.",
+      "conflict": true,
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8706a3bc9f30433b9a36b20523f0050as.png_960x960.png_.avif"
+    },
+    {
+      "subject": "adapter",
+      "option": "ZH1.5mmFemale JRMale",
+      "alt": "ZH 1.5 mm female to JR male. Image shows four leads, 10 cm each."
+    },
+    {
+      "subject": "adapter",
+      "option": "ZH1.5mmMale JRFemale",
+      "alt": "ZH 1.5 mm male to JR female. Image shows four leads, 10 cm each.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sec0edbbead584e3aa418d7d6bc3d444cY.png_960x960.png_.avif"
+    },
+    {
+      "subject": "adapter",
+      "option": "SH1.0mmFemaJRfema",
+      "alt": "The photo labels both ends female, JST or SH 1.0 mm to JR. Image shows four leads, 10 cm each.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9d455edbe999440b836d8b2ee6eb93861.jpg_960x960q75.jpg_.avif"
+    }
+  ],
+  "1005006282752781": [
+    {
+      "subject": "rotation",
+      "scope": "BL30 complete fan only, same view as photo",
+      "alt": "BL30 comparison photo. Left is CW (clockwise), right is CCW (counterclockwise).",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7aed48bfecf0433aa4395caf958412d22.jpg_960x960q75.jpg_.avif"
+    },
+    {
+      "subject": "dimensions",
+      "scope": "BL30 fan side view in Description",
+      "alt": "Side view labels 35 mm at the raised band, 32 mm at the body and 34 mm at the lip. The 19 mm arrow runs along the housing. None specifies the required opening. Which part of the housing must pass through?"
+    },
+    {
+      "subject": "appearance",
+      "scope": "BL30 complete fan only",
+      "alt": "The product photo labels the complete fan BL30 Brushless 30mm EDF.",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8fbb0ebaec41456aa5177a7da9abf4a1R.jpg_960x960q75.jpg_.avif"
+    }
+  ]
+}

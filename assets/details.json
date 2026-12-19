@@ -1,0 +1,1114 @@
+{
+  "1005001783256751": {
+    "description": "OP03X motor only — 20000KV, 3.0 g, fitted 7T 0.3M pinion, 2.0 mm 3P motor connector.",
+    "aiKeywords": [
+      "brushless motor"
+    ]
+  },
+  "1005013826853831": {
+    "description": "Receiver description specifies ELRS 3.x transmitters. Confirm firmware and band. Do not promise range based on antenna size."
+  },
+  "1005005882830790": {
+    "description": "The two-board option contains two 5A ESC boards. Check the separate prewired option for the JR and 51005 connectors.",
+    "aiKeywords": [
+      "indoor flight",
+      "speed controller"
+    ]
+  },
+  "1005006166725287": {
+    "description": "Controller dimensions 12.88 × 9.1 × 4.0 mm. The 0.6 g figure excludes wires.",
+    "aiKeywords": [
+      "Speed Controller"
+    ]
+  },
+  "1005001658233795": {
+    "description": "Five pinions, 3.17 mm bore, module 0.5, options from 10 to 20 teeth. Check 10 or 12 mm length.",
+    "aiKeywords": [
+      "pinion gear"
+    ]
+  },
+  "1005001783335278": {
+    "description": "Use the numbered positions 1–4 in the assembly diagram to distinguish the shafts.",
+    "aiKeywords": [
+      "small-scale model",
+      "brushed motor"
+    ]
+  },
+  "1005004607344243": {
+    "description": "Check package contents for the 1104 motor. The motor/prop/mount/saver bundle lists one motor.",
+    "aiKeywords": [
+      "brushless motor"
+    ]
+  },
+  "1005005878864814": {
+    "description": "50 mm, 28 AWG adapter. Confirm both ends by metal terminal gender, not plastic housing shape.",
+    "aiKeywords": [
+      "Servo Adapter"
+    ]
+  },
+  "1005011750239891": {
+    "description": "The FUTABA S-FHSS option specifies an RX62HE-S receiver with onboard 7A 2S controller. Check other protocols separately.",
+    "aiKeywords": [
+      "F3P",
+      "brushless motor"
+    ]
+  },
+  "1005006051992629": {
+    "description": "Package lists an AR3207G three-axis receiver with integrated 7A 2S controller and soldered 51005 power connector.",
+    "aiKeywords": [
+      "indoor flight",
+      "receiver"
+    ]
+  },
+  "1005001674141725": {
+    "description": "F3 EVO brushed flight controller with onboard receiver. Confirm FlySky versus FrSky version.",
+    "aiKeywords": [
+      "FPV",
+      "Flight Control"
+    ]
+  },
+  "1005004487014697": {
+    "description": "This F1 flight controller is described with an integrated FrSky D8 receiver.",
+    "aiKeywords": [
+      "flight control"
+    ]
+  },
+  "1005006100792747": {
+    "description": "Motor ESC prop mount includes a 1504 2800KV motor, soldered 2.54 mm three-pin plug, MX-12A ESC, 6030 propeller, mount and prop saver.",
+    "aiKeywords": [
+      "indoor flight",
+      "brushless motor"
+    ]
+  },
+  "1005005092298667": {
+    "description": "1.25 mm JST Y lead for two servos. Listed length 10 + 5 cm and weight 1.5 g.",
+    "aiKeywords": [
+      "indoor flight",
+      "Y cable"
+    ]
+  },
+  "1005006898609460": {
+    "description": "30 mm prop diameter, 9.6 g. Seller reports at least 50 g thrust on 1S under its test conditions.",
+    "aiKeywords": [
+      "micro jet planes",
+      "ducted fan"
+    ]
+  },
+  "1005008984228053": {
+    "description": "In the option “1.0mm plug 100”, 1.0 mm describes the connector and 100 denotes 100 degrees of travel.",
+    "aiKeywords": [
+      "indoor flight",
+      "micro servo"
+    ]
+  },
+  "1005001603787895": {
+    "description": "Pinion length 12 mm, 2.3 mm bore, module 0.5, options from 8 to 15 teeth.",
+    "aiKeywords": [
+      "pinion gear"
+    ]
+  },
+  "1005001531776102": {
+    "description": "Receiver 12.0 × 8.6 × 7.2 mm, 1.2 g. Two 1.5 mm three-pin plugs are listed.",
+    "aiKeywords": [
+      "receiver"
+    ]
+  },
+  "1005009313673913": {
+    "description": "Controller 11.5 × 7 × 1.0 mm, 0.22 g excluding leads. Confirm connector choice.",
+    "aiKeywords": [
+      "indoor aircraft",
+      "small-scale model"
+    ]
+  },
+  "1005002097301499": {
+    "description": "Forward is CW and reverse is CCW for this servo. Verify plug and direction independently.",
+    "aiKeywords": [
+      "digital servo"
+    ]
+  },
+  "1005001551323222": {
+    "description": "Series description lists 12A on 2S and 5A on 3S. Some option wording differs. Confirm actual board before use.",
+    "aiKeywords": [
+      "receiver"
+    ]
+  },
+  "1005005964371045": {
+    "description": "Package includes a Ma-RX42-X with telemetry and a separate 6A brushless controller. Select the receiver protocol separately.",
+    "aiKeywords": [
+      "micro airplanes",
+      "brushless motor"
+    ]
+  },
+  "1005002639049410": {
+    "description": "Listing calls 1.0 mm SH, 1.25 mm MX and 1.5 mm ZH. Check housing and pinout. Do not silently convert SH1.5 to ZH.",
+    "aiKeywords": [
+      "receiver"
+    ]
+  },
+  "1005005965254209": {
+    "description": "Kit lists a Ma-RX42-X receiver, MX-12A controller and 1104 brushless motor.",
+    "aiKeywords": [
+      "indoor aircraft",
+      "speed control"
+    ]
+  },
+  "1005001539932512": {
+    "description": "XR502 for FPV uses two antennas. Do not promise range.",
+    "aiKeywords": [
+      "FPV",
+      "receiver"
+    ]
+  },
+  "1005009012625200": {
+    "description": "300 mAh battery dimensions 6 mm thick × 16 mm wide × 39 mm long. Listed mass 7.6 g.",
+    "aiKeywords": [
+      "micro helicopters",
+      "LiPo battery"
+    ]
+  },
+  "1005002973104855": {
+    "description": "2 g micro servo, 260° travel. One servo plus arms and screws.",
+    "aiKeywords": [
+      "indoor flight",
+      "Micro Servo"
+    ]
+  },
+  "1005005802778106": {
+    "description": "6A working current, 8A only for 30 s. Listed weight 0.59 g and board length × width 20.5 × 6.9 mm.",
+    "aiKeywords": [
+      "indoor flight",
+      "micro motors"
+    ]
+  },
+  "1005002719212117": {
+    "description": "AP19 motor 1580KV, 24 mm diameter. The 10A figure is momentary, not continuous.",
+    "aiKeywords": [
+      "F3P",
+      "mini model"
+    ]
+  },
+  "1005009278369991": {
+    "description": "4.3 g micro servo. Listed dimensions 21.0 × 8.2 × 27 mm.",
+    "aiKeywords": [
+      "mini servo",
+      "Digital Servo"
+    ]
+  },
+  "1005004846459812": {
+    "description": "10A converter ESC described for HP05S and HP06V2 in MCP-X applications. Verify the actual revision.",
+    "aiKeywords": [
+      "micro helicopter",
+      "speed controller"
+    ]
+  },
+  "1005002144317363": {
+    "description": "Cable sets and Y leads differ. Y1 is one male to two female ends. Confirm quantity and terminal gender.",
+    "aiCaution": "AI groups several connector quantities together. Check the separate pack options in the description."
+  },
+  "1005007913380251": {
+    "description": "250 mAh pack, 39.5 × 19.5 × 10.0 mm. The seller uses a length unit for the weight. Ask for actual mass.",
+    "aiKeywords": [
+      "LiPo battery"
+    ]
+  },
+  "1005003713510628": {
+    "description": "150 mAh pack, approximately 40 × 12 × 5 mm. Verify the chosen pack quantity.",
+    "aiKeywords": [
+      "LiPo battery"
+    ]
+  },
+  "1005001585471266": {
+    "description": "The motor package lists one AP05 and a mount. The 5000KV package1 specifies a soldered 2.0 mm three-pin plug.",
+    "aiKeywords": [
+      "indoor flight",
+      "outrunner"
+    ]
+  },
+  "1005006056416253": {
+    "description": "30 mm prop diameter, 9.6 g. Seller reports at least 50 g thrust on 1S under its test conditions.",
+    "aiKeywords": [
+      "micro jet planes",
+      "ducted fan"
+    ]
+  },
+  "1005001743785776": {
+    "description": "For 4530 and 4530R only, 45 denotes 4.5 inch length (about 114 mm) and 30 denotes pitch. Other sizes differ.",
+    "aiKeywords": [
+      "indoor flight",
+      "propellers"
+    ]
+  },
+  "1005005143676588": {
+    "description": "The 8200KV Trex 150 tail motor has six poles, Y winding and 13.1 mm bell diameter.",
+    "aiKeywords": [
+      "micro helicopters",
+      "outrunner"
+    ]
+  },
+  "1005003060762892": {
+    "description": "Both 3A ESC with plugs1 and 3A ESC with plugs2 list a 1.0 mm receiver plug and 2.0 mm 3P motor connector. Only plugs2 of those two lists a 1.25 mm 2P female battery plug. The plug3 version uses JR. The bare board, K110 tail version and programming tool are separate options.",
+    "aiKeywords": [
+      "micro helicopters",
+      "micro motors"
+    ]
+  },
+  "1005006073254379": {
+    "description": "The 8 mm 1S combo pairs an MXL-RX62H series receiver with an 8520 brushed motor and a 75 mm prop.",
+    "aiKeywords": [
+      "Receiver"
+    ]
+  },
+  "1005006276407154": {
+    "description": "6A working current, 8A for 30 s. Listed mass 0.59 g and board length × width 20.5 × 6.9 mm. Confirm plug option.",
+    "aiKeywords": [
+      "micro motors",
+      "speed controller"
+    ]
+  },
+  "1005008097009718": {
+    "description": "Package lists one 1106 4000KV motor, one Ma-RX62HE-X with built-in 7A controller and two GWS5030 propellers.",
+    "aiKeywords": [
+      "brushless motor"
+    ]
+  },
+  "1005012416499676": {
+    "description": "The propfan model uses two propellers rotating in opposite directions.",
+    "aiKeywords": [
+      "propeller"
+    ]
+  },
+  "1005001541363860": {
+    "description": "Bundle lists three 1.7 g servos, one MX-3A ESC, RX42 receiver, AP02 motor, mount and GWS3020 prop.",
+    "aiKeywords": [
+      "indoor flight",
+      "brushless motor"
+    ]
+  },
+  "1005007428226847": {
+    "description": "AP03L motor ESC prop option lists a motor, mount and soldered 2.0 mm male plug. Confirm selected package.",
+    "aiKeywords": [
+      "brushless motor"
+    ]
+  },
+  "1005008998424194": {
+    "description": "500 mAh single-cell 3.7 V LiPo. Listed discharge rating 25C."
+  },
+  "1005002099400253": {
+    "description": "C1.5CLS PRO linear servo with 9 mm stroke, 21.4 × 15.2 × 6.0 mm body and 1.5 g weight. Check JST1.25 versus JR option.",
+    "aiCaution": "AI mentions D03013 while the seller text specifies C1.5CLS PRO. Do not transfer photos, dimensions or fit across models."
+  },
+  "1005007479025526": {
+    "description": "The four-piece 720 motor set includes two clockwise and two counterclockwise motors.",
+    "aiKeywords": [
+      "indoor flight",
+      "propellers"
+    ]
+  },
+  "1005003512376612": {
+    "description": "RX motor 1.7g servos prop bundle lists an AR5202-D Spektrum DSMX/2 receiver, MP05 4000KV motor and mount.",
+    "aiKeywords": [
+      "FPV",
+      "receiver"
+    ]
+  },
+  "1005001749942796": {
+    "description": "HP06S 6800KV motor weighs 6.5 g and has a 1.5 mm shaft. The 6A figure is limited to 20 seconds.",
+    "aiKeywords": [
+      "micro helicopters",
+      "outrunner"
+    ]
+  },
+  "1005005845697447": {
+    "description": "Board measures 10 × 8 × 4 mm and weighs 0.4 g.",
+    "aiKeywords": [
+      "micro drones",
+      "speed control"
+    ]
+  },
+  "1005008926367395": {
+    "description": "The 51005 charger option includes the charger and USB cable for four compatible 3.7 V packs. Check the connector before ordering.",
+    "aiKeywords": [
+      "small-scale model",
+      "Charger"
+    ]
+  },
+  "1005004297379466": {
+    "description": "The 180 2pcs Futaba option is a pair of 3.7 g servos with 180° travel and Futaba plugs.",
+    "aiKeywords": [
+      "mini airplanes",
+      "digital servo"
+    ]
+  },
+  "1005009243237297": {
+    "description": "Y cable for servo, receiver or flight controller connections. Verify both ends.",
+    "aiKeywords": [
+      "Servo Splitter"
+    ]
+  },
+  "1005006282752781": {
+    "description": "BL30 EDF with leads and plugs weighs 9.1 g. The 8800KV fan is listed at 85 g thrust on 2S and 120 g on 3S at 5.5 A under seller test conditions. The pair includes one CW and one CCW. The two single-fan choices list 51005 3P. The 7A ESC bundles add a controller with red JST battery and JR receiver plugs.",
+    "aiKeywords": [
+      "small-scale model",
+      "brushless motor"
+    ]
+  },
+  "1005003626963268": {
+    "description": "Lithium polymer battery with listed capacity 180 mAh. Confirm the plug option."
+  },
+  "1005001561900364": {
+    "description": "A2212 motors list 3.0 or 3.5 mm banana connectors. Check the plug supplied. The 1000KV motor figures do not apply to every option.",
+    "aiKeywords": [
+      "outrunner"
+    ]
+  },
+  "1005006177785042": {
+    "description": "6A working current, 8A for 30 s. Weight 0.59 g without leads versus 1.63 g with connectors and cables. Board length × width 20.5 × 6.9 mm.",
+    "aiKeywords": [
+      "small-scale drone",
+      "speed control"
+    ]
+  },
+  "1005009327693845": {
+    "description": "4530 propeller pack of four with two CW and two CCW, two grey and two orange. Verify bore independently. Do not infer rotation by color.",
+    "aiKeywords": [
+      "propellers"
+    ]
+  },
+  "1005012570737074": {
+    "description": "BL12 motor 9 g, 20 mm long. Listed with soldered 2.0 mm three-pin male plug and a female three-pin plug.",
+    "aiKeywords": [
+      "indoor flight"
+    ]
+  },
+  "1005009805824639": {
+    "description": "The seller describes this 5000KV motor as 1S only and warns about heat on 2S. Title says 1503 but description says 503. Check motor label before ordering.",
+    "aiKeywords": [
+      "indoor flight",
+      "brushless motor"
+    ]
+  },
+  "1005011629679082": {
+    "description": "For 1503 2800KV Motor ESC bundles, A is clockwise, B counterclockwise, AB includes both prop directions with one motor and one MX-12A controller.",
+    "aiKeywords": [
+      "brushless motor"
+    ]
+  },
+  "1005001963269407": {
+    "description": "AFRC D1302 micro servo 1.7 g with 110 mm lead. Seller suggests the 1.25 mm connector for the UMX Cessna 182. Check the actual socket and pin order. Do not equate with PA030120.",
+    "aiKeywords": [
+      "micro servo",
+      "micro servo"
+    ]
+  },
+  "1005006250807910": {
+    "description": "MXR62 V3 lists PPM, MBUS and SBUS output, a built-in 5A brushed controller and 0.37 g board weight. Check version before choosing the output.",
+    "aiKeywords": [
+      "receiver"
+    ]
+  },
+  "1005005380000426": {
+    "description": "RX42E-X-G receiver bundle lists a three-axis gyro and 5A ESC. The included 2.0 mm three-pin plug does not establish the servo socket pitch.",
+    "aiKeywords": [
+      "receiver"
+    ]
+  },
+  "1005005636858517": {
+    "description": "FR7018T receiver bundle includes three soldered 2.0 mm female banana connectors, three male plugs and heat shrink.",
+    "aiKeywords": [
+      "F3P",
+      "receiver"
+    ]
+  },
+  "1005013636089110": {
+    "description": "Four three-pin servo adapters per pack. The variations cover 1.0, 1.25 and 1.5 mm to JR. Duplicate option labels and conflicting image text require confirmation of both ends by photo before ordering."
+  },
+  "1005001543464105": {
+    "description": "This 1.7 g servo has a listed 110 mm lead. Seller suggests a 1.25 mm connector for car models. Confirm the actual socket before choosing a plug.",
+    "aiKeywords": [
+      "micro servo",
+      "micro servo"
+    ]
+  },
+  "1005012737234539": {
+    "description": "RXC87-3E-X series intended for small scale cars including 1/87 and 1/72. Match protocol and board version.",
+    "aiKeywords": [
+      "small-scale model",
+      "receiver"
+    ]
+  },
+  "1005006319224618": {
+    "description": "RX32M series lists five channels with an onboard brushed controller and three electromagnetic servo channels. Verify actuator type.",
+    "aiKeywords": [
+      "receiver"
+    ]
+  },
+  "1005003273337601": {
+    "description": "The power system lists a 1104 4300KV motor, a GWS5030 prop, a prop saver and a motor mount.",
+    "aiKeywords": [
+      "indoor flight",
+      "brushless motor"
+    ]
+  },
+  "1005002954748282": {
+    "description": "RX62E-X V3.1 has a 5A 1S brushless ESC. Its board is 8.2 mm longer than the RX62H, not 8.2 mm long. Only some versions support telemetry.",
+    "aiKeywords": [
+      "receiver"
+    ]
+  },
+  "1005001579527430": {
+    "description": "RX62H-X-G V3.1 for micro airplanes has two integrated linear servos and two independent servo channels.",
+    "aiKeywords": [
+      "receiver"
+    ]
+  },
+  "1005001877168285": {
+    "description": "FR7012-X seven-channel series for F3P flight lists an onboard 20A 3S brushless controller and DC-DC buck BEC. Verify receiver protocol.",
+    "aiKeywords": [
+      "F3P",
+      "receiver"
+    ]
+  },
+  "1005003028774204": {
+    "description": "Round pins with 1.27 mm pitch. Two pins are commonly used with brushed motors and three with micro brushless motors. Verify pin count and gender. These are not 1.25 mm servo leads.",
+    "aiKeywords": [
+      "receiver"
+    ]
+  },
+  "1005001713611677": {
+    "description": "Spektrum RX and Spektrum TELEM RX are separate options. RX with plugs PH2.0 includes a soldered PH2.0 female power plug and motor sockets. Confirm battery and motor connectors separately.",
+    "aiKeywords": [
+      "micro airplanes",
+      "receiver"
+    ]
+  },
+  "1005009292947517": {
+    "description": "MX-5A two-way speed controller. The JR 51005 option lists JR receiver, 51005 2P female battery and 2.0 mm 3P female motor connectors. Do not transfer this to PH2.0.",
+    "aiKeywords": [
+      "Speed Control"
+    ]
+  },
+  "1005001501380436": {
+    "description": "AR52-X series has five independent servo ports and automatic binding. Match protocol and telemetry option separately.",
+    "aiKeywords": [
+      "Receiver"
+    ]
+  },
+  "1005001499371800": {
+    "description": "DZP30 1500KV motor mass 32 g excluding accessories and props. Seller discusses a counter-rotating pair of three-blade GWS7035 props with different mounting requirements. Confirm the chosen package.",
+    "aiKeywords": [
+      "F3P",
+      "brushless motor"
+    ]
+  },
+  "1005003152992064": {
+    "description": "Bidirectional 1A brushed controller module for applications such as a model winch. Check the supplied connectors separately.",
+    "aiKeywords": [
+      "speed control"
+    ]
+  },
+  "1005001499601660": {
+    "description": "AR52-X series receiver with five independent servo ports and automatic binding. Check D8, D16 and ACCST variant and telemetry separately.",
+    "aiKeywords": [
+      "receiver"
+    ]
+  },
+  "1005002056645090": {
+    "description": "K30 complete fan has a 30 mm propeller, 35 mm maximum duct diameter and 8.8 g unit weight. A prop-only option is not a complete fan.",
+    "aiKeywords": [
+      "Ducted Fan"
+    ]
+  },
+  "1005005434779098": {
+    "description": "Kit lists a MA-RX42-X with brushed controller, 8520 brushed motor with 1.25 mm 2P connector, and two 75 mm propellers with 1.0 mm bore.",
+    "aiKeywords": [
+      "small-scale aircraft",
+      "receiver"
+    ]
+  },
+  "1005008392997576": {
+    "description": "The 2.3 g long-throw linear servo has a 70/30 offset for aileron differential. Do not assume symmetric travel.",
+    "aiKeywords": [
+      "Linear Servo"
+    ]
+  },
+  "1005005296369126": {
+    "description": "X6 Mode 1 has right-hand throttle. Mode 2 has left-hand throttle. The six AA cells are not included.",
+    "aiKeywords": [
+      "receiver"
+    ]
+  },
+  "1005011526113347": {
+    "description": "60 mAh pack 25.6 × 11.5 × 4 mm, 1.6 g. The 80 mAh pack is 17 × 12 × 8 mm, 2.44 g. Both weights include leads. Both list Molex 1.25 mm 2P. Charger can charge four at once.",
+    "aiKeywords": [
+      "LiPo battery"
+    ]
+  },
+  "1005001553662273": {
+    "description": "Ma-RX42-X V2.3 series has a built-in 5A 1S brushed ESC. In PPM mode MBUS outputs eight channels and other ports are disabled. In SBUS mode Port 3 carries SBUS and other ports retain PWM. The extra port described for the A3 version is for GUI programming.",
+    "aiKeywords": [
+      "Receiver"
+    ]
+  },
+  "1005009231486846": {
+    "description": "Package lists one AP05 5000KV motor with RX42E-X receiver. Choose the protocol and telemetry option separately.",
+    "aiKeywords": [
+      "indoor flight",
+      "receiver"
+    ]
+  },
+  "1005002014231992": {
+    "description": "Bundle lists three LSM1300 linear servos, RX42E-X, AP02 motor and mount, and a pair of 60 mm propellers.",
+    "aiKeywords": [
+      "indoor flight",
+      "linear servo"
+    ]
+  },
+  "1005002020175638": {
+    "description": "This AP03 package lists three 2.2 g digital servos, RX42E-X, motor mount and two GWS3020 propellers.",
+    "aiKeywords": [
+      "indoor flight",
+      "brushless motor"
+    ]
+  },
+  "1005008751113529": {
+    "description": "Motor ESC props option includes one 1815 motor with soldered plug, one MX-12A ESC with matching plugs and two GWS5030 props.",
+    "aiKeywords": [
+      "F3P",
+      "brushless motor"
+    ]
+  },
+  "1005001713585455": {
+    "description": "Ma-RX42E-X series has an integrated 5A single-cell brushless controller. The similar-looking Ma-RX42-X uses a brushed controller.",
+    "aiKeywords": [
+      "micro aircraft",
+      "receiver"
+    ]
+  },
+  "1005001543863068": {
+    "description": "AS0022 Orlandoo 2.2 g low-voltage servo. Seller discusses MA2-550 and A-type mounting. Confirm plug option and mounting point.",
+    "aiKeywords": [
+      "micro models",
+      "digital servo"
+    ]
+  },
+  "1005004239980244": {
+    "description": "GWS7035 three-blade propeller diameter 175 mm, bore 5 mm with adapters listed. Confirm direction and actual shaft.",
+    "aiKeywords": [
+      "propeller"
+    ]
+  },
+  "1005005504098686": {
+    "description": "AR3207G package lists a three-axis receiver with built-in 7A 2S controller, soldered red female JST power plug and 1.5 mm 3P motor socket.",
+    "aiKeywords": [
+      "receiver"
+    ]
+  },
+  "1005001765545843": {
+    "description": "For XP12A 2mm red JST, seller lists 2.0 mm motor banana plugs, JR receiver plug and red JST battery plug. XP12A red JST instead lists a JR motor plug and 1.25 mm 3P receiver plug. Check all three ends.",
+    "aiKeywords": [
+      "micro helicopters",
+      "speed control"
+    ]
+  },
+  "1005001549025109": {
+    "description": "Ma-RX62HE-X series lists six independent servo ports and a brushless ESC rated 7A on 2S or 5A on 3S. The battery input does not specify servo output voltage.",
+    "aiKeywords": [
+      "mini airplanes",
+      "receiver"
+    ]
+  },
+  "1005002818004569": {
+    "description": "5 g 4300KV brushless motor. Shaft diameter 1.5 mm, length 4.8 mm. Shaft and plug dimensions are separate.",
+    "aiKeywords": [
+      "FPV",
+      "Micro Drones"
+    ]
+  },
+  "1005001579422981": {
+    "description": "RX62H-X-G V3.1 series for micro airplanes lists two built-in linear servos and two independent servo channels. Confirm protocol before ordering.",
+    "aiKeywords": [
+      "indoor flight",
+      "small-scale aircraft"
+    ]
+  },
+  "1005002009090621": {
+    "description": "1.9 g servo has a longer 0412 motor with a protruding section compared to the 1.7 g version with 0408 motor. Check clearance. Confirm the actual plug even for a listed helicopter.",
+    "aiKeywords": [
+      "mini servo",
+      "micro servo"
+    ]
+  },
+  "1005004511720442": {
+    "description": "AR3201 V2 has two brushed motor controllers. G identifies the optional SR3X three-axis version. DSM and DSM TELEM are different. Check the exact transmitter protocol before choosing an option.",
+    "aiKeywords": [
+      "receiver"
+    ]
+  },
+  "1005004596612270": {
+    "description": "On this AR3201 V2 listing the power system adds two 30 mm fans. Soldered plugs refers to two 1.25 mm 2P brushed motor sockets and a 51005 male power lead. Verify the bundle separately.",
+    "aiKeywords": [
+      "micro airplanes",
+      "receiver"
+    ]
+  },
+  "1005003163881062": {
+    "description": "FlySky 2A RX on this combo denotes the MXL-RX62H-A2 AFHDS 2A receiver. Verify radio protocol before selecting the bundle.",
+    "aiKeywords": [
+      "micro aircraft"
+    ]
+  },
+  "1005010522278784": {
+    "description": "MX-12A-Lite board dimensions 12 × 22 × 3.2 mm. Seller lists 12A continuous and 2S to 3S input. Do not infer BEC voltage.",
+    "aiKeywords": [
+      "F3P",
+      "speed control"
+    ]
+  },
+  "1005010545217778": {
+    "description": "RXC87E is a miniature eight-channel 2.4 GHz receiver for RC cars. Confirm protocol and outputs for the selected revision.",
+    "aiKeywords": [
+      "receiver"
+    ]
+  },
+  "1005002586667332": {
+    "description": "MP05 1304 motor 4000KV, 5.4 g including leads. The motor plug is a 1.5 mm JST three-pin connector. Check whether a receiver or mount is included separately.",
+    "aiKeywords": [
+      "mini airplanes",
+      "brushless motor"
+    ]
+  },
+  "1005005414397248": {
+    "description": "MX-15A brushless controller is described for small aircraft including F3P models. Match the wiring option to both motor and receiver.",
+    "aiKeywords": [
+      "F3P",
+      "Speed Control"
+    ]
+  },
+  "1005002973080680": {
+    "description": "One 2 g micro servo with 180° travel, arms and screws. Distinguish the separate 260° listing.",
+    "aiKeywords": [
+      "indoor flight",
+      "Micro Servo"
+    ]
+  },
+  "1005001502698377": {
+    "description": "Linear micro servo with 8 mm travel, 18.1 × 15.2 × 7.8 mm body and 1.3 g excluding wires. Different from the 9 mm travel servo.",
+    "aiKeywords": [
+      "indoor flight",
+      "linear servo"
+    ]
+  },
+  "1005003514721747": {
+    "description": "RX motor 1.7g servos prop option includes an AR5202-S Futaba S-FHSS receiver, MP05 4000KV motor, mount, three 1.7 g servos and GWS5030 propeller.",
+    "aiKeywords": [
+      "FPV",
+      "receiver"
+    ]
+  },
+  "1005009275396029": {
+    "description": "Four-way 3.7 V charger. The 51005 package lists a charger and USB cable. PH2, Red JST and JST125 add four adapter leads for PH2.0, red JST or JST 1.25 mm respectively. Check connector polarity separately.",
+    "aiKeywords": [
+      "Charger"
+    ]
+  },
+  "1005002986376987": {
+    "description": "DM-S0090D 9 g servo. Choose travel (90°, 180° or 270°) separately from JR or Futaba. The seller describes 360° as continuous rotation, not fixed-angle control. Confirm the transmitter range for 270° because extreme commands can cause continuous motion.",
+    "aiKeywords": [
+      "micro servo",
+      "digital servo"
+    ]
+  },
+  "1005001543760731": {
+    "description": "MP03 7200KV bundle lists three 1.7 g digital servos, RX42, DP-3A ESC, motor, mount, screws and GWS3020 propeller.",
+    "aiKeywords": [
+      "micro models",
+      "brushless motor"
+    ]
+  },
+  "1005003834657442": {
+    "description": "Single-cell pack listed with 51005 or PH2.0 connector, approximately 9.5 g, 8 × 20 × 37.6 mm. Match both connector and polarity.",
+    "aiKeywords": [
+      "LiPo battery"
+    ]
+  },
+  "1005013820284187": {
+    "description": "Receiver uses AFHDS 2A. Listed weight 0.9 g, dimensions 11 × 25 mm. Range depends on the installation."
+  },
+  "1005012371349613": {
+    "description": "MXR62-A2 Pro is listed at 0.47 g, 14 × 9.8 mm, up to nine servo channels and a 7A brushed ESC. PPM, MBUS and SBUS are listed. For 2S use the seller requires both servos and brushed motor to be rated for 2S.",
+    "aiKeywords": [
+      "Speed Control"
+    ]
+  },
+  "1005002643300671": {
+    "description": "Reversed-shaft AP03 with 4000KV, 5000KV or 7000KV choices. Shaft diameter 1.5 mm and length 6 mm. Listed mass 3.1 g including mount and wires.",
+    "aiKeywords": [
+      "indoor flight",
+      "brushless motor"
+    ]
+  },
+  "1005005105829443": {
+    "description": "RCD3013M is the uncased RCD3015mini converter. Both PAL and NTSC are supported. Verify camera output and display standard. Board size 48 × 15 × 6.13 mm, weight 3.6 g. The seller lists a Mini HDMI female to Micro HDMI male adapter cable.",
+    "aiKeywords": [
+      "FPV"
+    ]
+  },
+  "1005009289067204": {
+    "description": "Servo tester for one to three servos. Manual uses the knob, neutral returns to center, automatic sweeps. Check mechanical limits before testing.",
+    "aiKeywords": [
+      "speed control"
+    ]
+  },
+  "1005001501236370": {
+    "description": "AR52-X has five independent servo ports and automatic binding. Confirm the exact FlySky protocol and telemetry option separately.",
+    "aiKeywords": [
+      "receiver"
+    ]
+  },
+  "1005003152945927": {
+    "description": "Two-wire brushed motor controller. Forward, reverse and stop. Listed board size 20 × 17 mm. Confirm input and battery limits with the seller.",
+    "aiKeywords": [
+      "small-scale models",
+      "Brushed Motor"
+    ]
+  },
+  "1005004968468967": {
+    "description": "Pinion gear has seven teeth, a 0.8 mm bore and module 0.3.",
+    "aiKeywords": [
+      "pinion gear"
+    ]
+  },
+  "1005003694371113": {
+    "description": "GWS4040 / EP4040: 102 mm (4 inch) diameter, 4 mm shaft hole, listed mass 1.07 g.",
+    "aiKeywords": [
+      "indoor flight",
+      "propellers"
+    ]
+  },
+  "1005012134917099": {
+    "description": "BLH30 six-blade 30 mm fan with 1104 12500KV motor. 23.4 g includes the 25A controller. Seller test lists sustained 170 g at 16A and 11.1 V, versus a 209 g peak. Do not apply to BL30.",
+    "aiKeywords": [
+      "micro jet planes",
+      "ducted fan"
+    ]
+  },
+  "1005007348509584": {
+    "description": "Four 10 cm leads. The seller text calls the small end JST 1.5 mm and the option photos label ZH 1.5 mm. Match the metal contacts and housing. JR male pairs with the small female end. Futaba type female pairs with the small male end."
+  },
+  "1005009408373839": {
+    "description": "BLS30 30 mm fan with 7A controller weighs 16.3 g. Seller reports 130 g thrust at 11.1 V and 6.5 A. Power connector XT30 and receiver plug JST 1.0 mm. Check the controller version as the title uses 6.5A.",
+    "aiKeywords": [
+      "mini aircraft",
+      "flight control"
+    ]
+  },
+  "1005004399233284": {
+    "description": "220 mAh 3.7 V single-cell battery with 1.25 mm two-pin plug. The current and C-rate figures in the listing disagree. Confirm the pack label with the seller before selecting charging or discharge settings."
+  },
+  "1005002727796797": {
+    "description": "EP5043 five-piece propeller pack. Diameter 12.7 cm, bore 3.5 mm, hub thickness 7 mm and listed weight 1.58 g.",
+    "aiKeywords": [
+      "propellers"
+    ]
+  },
+  "1005001795399917": {
+    "description": "XC-10A miniature brushless car controller for sensorless motors. Seller lists low-voltage, heat and signal-loss protection.",
+    "aiKeywords": [
+      "mini models"
+    ]
+  },
+  "1005004399738495": {
+    "description": "Aluminum servo arm, 20 teeth, 25 mm long with 1.5 mm linkage hole. Check spline count and diameter separately. Servo weight alone does not establish fit.",
+    "aiKeywords": [
+      "aluminum alloy"
+    ]
+  },
+  "1005008397496749": {
+    "description": "850 mAh 7.4 V 2S battery, 15 × 31 × 53 mm, approximately 45 g with red JST discharge plug."
+  },
+  "1005001795320875": {
+    "description": "XC-6A controller for miniature cars and sensorless brushless motors. Confirm control mode for the car and transmitter.",
+    "aiKeywords": [
+      "speed control"
+    ]
+  },
+  "1005008397367085": {
+    "description": "600 mAh 7.4 V 2S pack. 12 × 26 × 44 mm, 44 g. Red JST connector with 4 cm lead."
+  },
+  "1005012751044013": {
+    "description": "M30LED is a brushed ducted fan with a red LED ring. The seller describes brighter light as throttle increases.",
+    "aiKeywords": [
+      "micro jet planes",
+      "Propeller"
+    ]
+  },
+  "1005004864102533": {
+    "description": "1106 4000KV motor 7.2 g with cables. Seller test with GWS5030 propeller reports 180 g thrust at 7.2 V and 4.7 A. The package image lists 2.0 mm but its arrow says 1.5 mm. Confirm actual three-pin connector before purchase.",
+    "aiKeywords": [
+      "mini airplanes",
+      "brushless motor"
+    ]
+  },
+  "1005001683794764": {
+    "description": "AP03 with 3020 propeller: 4000KV lists 1S–2S and 61 g thrust at 7.4 V, 1.7 A. The 7500KV version lists 1S only and 44 g at 3.7 V, 2.1 A. Do not transfer the 2S rating. Both list a 1.5 mm shaft.",
+    "aiKeywords": [
+      "indoor flight",
+      "micro aircraft"
+    ]
+  },
+  "1005001693115290": {
+    "description": "D0603 racing motor, 1.0 mm shaft, 9 mm diameter, 1.53 g each. Choose 14000KV, 16000KV or 20000KV separately. One motor in the listed pack.",
+    "aiKeywords": [
+      "mini airplanes",
+      "brushless motor"
+    ]
+  },
+  "1005007842091856": {
+    "description": "DZP13 2200KV contra-rotating motor, 13 g and 24 mm long excluding shaft. Seller reports 180 g with three-blade GWS5030 at 7.4 V, 2.1 A per side, and 176 g with 6030 at 8.08 V, 3.3 A per side.",
+    "aiKeywords": [
+      "indoor aircraft",
+      "brushless motor"
+    ]
+  },
+  "1005003967268159": {
+    "description": "GWS4025 / EP4025 direct-drive black propeller, 100 mm long and 12 mm wide. Listed mass 1.21 g.",
+    "aiKeywords": [
+      "indoor aircraft",
+      "micro aircraft"
+    ]
+  },
+  "1005005044373570": {
+    "description": "MA-RX42-S Futaba S-FHSS version, four independent ports and built-in 5A single-cell brushed ESC. Dimensions 18.5 × 12 × 6.5 mm excluding antenna.",
+    "aiKeywords": [
+      "mini aircraft",
+      "receiver"
+    ]
+  },
+  "1005001765672724": {
+    "description": "XP-3A is a single-cell brushless ESC without BEC. 3A continuous, 4A burst for up to 10 seconds. Seller lists 11 × 13 × 8 mm and 0.7 g.",
+    "aiKeywords": [
+      "micro aircraft"
+    ]
+  },
+  "1005002831190689": {
+    "description": "Five pairs of 2.0 mm three-pin round motor connectors: five male and five female. The seller also lists 50 cm of 1.0 mm heat-shrink tubing. The tubing dimension is not the connector pitch.",
+    "aiKeywords": [
+      "Micro Helicopters",
+      "micro motors"
+    ]
+  },
+  "1005001915718420": {
+    "description": "Genius CP / Mini CP dual brushless conversion controller. 10A main and 3.5A tail ESC. 4.25 g and 26 × 43.5 × 8.6 mm excluding wires.",
+    "aiKeywords": [
+      "speed control"
+    ]
+  },
+  "1005005146130760": {
+    "description": "GWS DD-5030 propeller, 127 mm diameter, 4.0 mm shaft bore, approximately 1.5 g.",
+    "aiKeywords": [
+      "indoor planes",
+      "micro drones"
+    ]
+  },
+  "1005001715927821": {
+    "description": "XP-7A Walkera version uses a 1.25 mm 3P receiver plug, 51005 2P battery connector and black three-pin motor connector. Standard version instead lists three blue motor wires.",
+    "aiKeywords": [
+      "mini aircraft"
+    ]
+  },
+  "1005007464682825": {
+    "description": "D0705 reversed shaft micro motor, 15000KV, 3 g and 1.0 mm shaft. Listed for 3–4.2 V. Match controller and motor plug separately.",
+    "aiKeywords": [
+      "small-scale models",
+      "brushless motor"
+    ]
+  },
+  "1005001685098960": {
+    "description": "RCD3015mini with Mini HDMI. Seller distinguishes cameras supporting playback from those supporting live output. Confirm the specific camera model, HDMI output mode and IR remote support before buying.",
+    "aiKeywords": [
+      "HDMI to AV conversion"
+    ]
+  },
+  "1005001749574448": {
+    "description": "Trex 150 listing: the HP06S main motor option is described as 8200KV, 1.5 mm shaft, 13.6 mm bell. HP03T V2 tail motor is 8000KV, 1.4 mm shaft, 13.1 mm bell. Title says HP06V2 but option and description say HP06S. Confirm part markings before ordering.",
+    "aiKeywords": [
+      "micro helicopters",
+      "brushless motor"
+    ]
+  },
+  "1005009939652534": {
+    "description": "AP15 indoor outrunner. Both sets list a prop saver. The Motor ESC prop set also lists an MX-12A controller with plugs and hardware. Confirm propeller inclusion before ordering.",
+    "aiKeywords": [
+      "F3P",
+      "outrunner"
+    ]
+  },
+  "1005001552192517": {
+    "description": "K110 brushless tail conversion with HP03T V2, two 35 mm four-blade props, DP-3A controller and leads. The signal lead is listed even though it is absent from the picture.",
+    "aiKeywords": [
+      "brushless tail ESC"
+    ]
+  },
+  "1005001744577105": {
+    "description": "HP05S 12500KV and 14000KV motors list a 13 × 14 mm body, 5.2 g mass and a 1.5 mm shaft projecting 6 mm. Check winding before comparing current limits.",
+    "aiKeywords": [
+      "micro helicopters",
+      "brushless motor"
+    ]
+  },
+  "1005006422998326": {
+    "description": "8520 gearbox assembly lists an 8:36 ratio, 1.25 mm plug and 5030 prop. Seller gives 9.8 g assembled and up to 54 g thrust at 3.7 V for that combination.",
+    "aiKeywords": [
+      "indoor flight",
+      "small-scale aircraft"
+    ]
+  },
+  "1005001678715663": {
+    "description": "Contra-rotating 2200KV assembly lists 13 g and a 13 × 24 mm body excluding shaft. The rear GWS 5030 blade requires a different bore. Verify the supplied props and hub.",
+    "aiKeywords": [
+      "indoor flight",
+      "brushless motor"
+    ]
+  },
+  "1005003626509492": {
+    "description": "Seller describes a brushed 8520 motor, 8.5 × 20 mm, with a 1 mm shaft projecting 5.7 mm. CW uses red/blue leads and CCW white/black on this listing. Cover conflicts on motor type and lead length (100 vs 110 mm). Confirm actual parts.",
+    "aiKeywords": [
+      "mini drone",
+      "brushed motor"
+    ]
+  },
+  "1005009401379983": {
+    "description": "Four LEDs (two red, one white, one green), 30 cm light leads, 10 cm three-pin 1.0 mm receiver lead and a two-pin Y lead. Board measures 11.9 × 22 × 5 mm.",
+    "aiKeywords": [
+      "receiver"
+    ]
+  },
+  "1005004757706409": {
+    "description": "USB-PG02 programmer description lists 3-pin and 4-pin cables. Check the exact receiver revision, including RX42E V3 or AR3201/AR3201G V1 or V2, before choosing the tool.",
+    "aiKeywords": [
+      "receiver"
+    ]
+  },
+  "1005006709564141": {
+    "description": "200 mAh 2S 7.4 V 20C LiPo, about 14 g, 11 × 19 × 36 mm with balance lead and red JST. Confirm battery delivery at checkout.",
+    "aiKeywords": [
+      "small-scale models",
+      "LiPo battery"
+    ]
+  },
+  "1005003997862510": {
+    "description": "56 mm prop, 0.23 g. Seller describes a tight fit on a 1 mm shaft with a nominal 0.95 mm bore.",
+    "aiKeywords": [
+      "indoor aircraft",
+      "micro drones"
+    ]
+  },
+  "1005003336249514": {
+    "description": "Dobby frame set describes four motors and four folding propellers. Motor text lists 4300KV and a 1.5 mm shaft. Confirm the selected pack and rotation.",
+    "aiKeywords": [
+      "micro drones",
+      "Brushless Motor"
+    ]
+  },
+  "1005007458502713": {
+    "description": "Bidirectional brushed mini car controller with brake switch, 10.5 × 6.5 mm, 0.19 g, listed for 3–5 V and 6 A.",
+    "aiKeywords": [
+      "small-scale models",
+      "speed controller"
+    ]
+  },
+  "1005009358569797": {
+    "description": "6 A brushless controller lists 0.59 g bare or 3.3 g with leads and plugs, 20.5 × 6.9 mm board, red JST battery plug, JR receiver plug and three-pin 2.0 mm motor plug.",
+    "aiKeywords": [
+      "micro aircraft"
+    ]
+  },
+  "1005009278210148": {
+    "description": "Seller describes the FR7012-X as a 7CH F3P receiver with integrated 15 A brushless controller and step-down BEC. Check the D16 firmware and region with the seller.",
+    "aiKeywords": [
+      "Receiver"
+    ],
+    "aiCaution": "The AI summary says 6CH while the seller says 7CH. Confirm the usable channels on the exact board."
+  },
+  "1005009318510275": {
+    "description": "XR502 FPV receiver series has two antennas. Seller describes the FlySky AFHDS 2A version with RSSI, SBUS and PPM outputs. Check the chosen protocol.",
+    "aiKeywords": [
+      "FPV",
+      "micro drones"
+    ]
+  },
+  "1005009360738307": {
+    "description": "1104 kit includes a mount arm, folding 72 mm prop pair, 2345 three-blade prop, 6 A controller, tester with BEC and USB charger. Battery excluded.",
+    "aiKeywords": [
+      "brushless motor"
+    ]
+  },
+  "1005002124968649": {
+    "description": "RCD3060 overlays two voltage readings on PAL or NTSC video. Seller lists 40 × 20 × 5 mm and 4 g. Voltage ranges conflict (5–26 V vs 4.5–16 V). Confirm power and measurement limits separately before use.",
+    "aiKeywords": [
+      "FPV"
+    ]
+  },
+  "1005007890905728": {
+    "description": "DM-S0090MD-3 metal gear servo. Title says 9 g but the seller table lists 12 g, 23 × 12.5 × 22 mm, 15 cm lead and 4.8–6 V. Verify the actual weight and 270 or 360 degree option.",
+    "aiKeywords": [
+      "digital servo"
+    ]
+  },
+  "1005001534088708": {
+    "description": "AP02 7000KV for a single cell. Listed as 2.3 g including triangle mount and leads, with a 1.5 mm shaft projecting 4 mm. Seller lists 2508 to 3020 props.",
+    "aiKeywords": [
+      "indoor flight",
+      "micro aircraft"
+    ]
+  },
+  "1005006521023708": {
+    "description": "Five-wire 2 g servo kit with three horns and two screws. On this unit red and black go to the motor. Brown, yellow and white go to the 5 kΩ potentiometer with yellow at the wiper. This is not a standard three-wire servo.",
+    "aiKeywords": [
+      "digital servo"
+    ]
+  },
+  "1005005197943740": {
+    "description": "2.54 mm three-pin round connectors for small brushless motors. Package lists five connector pairs and 30 heat-shrink sleeves.",
+    "aiKeywords": [
+      "round pin connector"
+    ]
+  },
+  "1005001908269930": {
+    "description": "BLHeli programming tool description names DP-3A, MX-3A, XP-3A, XP-7A and XP-12A among supported controllers. Confirm the exact hardware and firmware before use.",
+    "aiCaution": "The AI summary calls this universal. Verify a listed controller and firmware before choosing the tool."
+  },
+  "1005009279500924": {
+    "description": "MP05 1304 4000KV motor weighs 5.4 g with leads and uses a three-pin 1.5 mm JST. Seller distinguishes the DSM receiver and telemetry versions. Check package contents.",
+    "aiKeywords": [
+      "micro aircraft",
+      "brushless motor"
+    ]
+  },
+  "1005010763409860": {
+    "description": "Four 90 mm propellers, two clockwise and two counterclockwise, two grey and two orange. Do not infer direction from color alone."
+  },
+  "1005002092140373": {
+    "description": "D05180MG offers one standard or one reversed servo. Check the direction of the original swash servo. The 180CFX mention alone does not determine rotation.",
+    "aiKeywords": [
+      "micro servo",
+      "micro servo"
+    ]
+  },
+  "1005013698300451": {
+    "description": "Seller image only. D30T MG-HV lists 4.8 g including signal wire, 20 × 8 × 17.4 mm. At 6.0, 7.4 and 8.4 V, the pictured torque values are 1.10, 1.48 and 1.82 kgf·cm respectively. Do not transfer to another revision."
+  },
+  "1005011819925730": {
+    "description": "MP03T 13800KV motor lists 3.8 g with cables, 1.5 mm shaft, M2 prop mount and M1.6 motor mounting screws."
+  },
+  "1005012675008113": {
+    "description": "450 mAh 7.4 V 2S 25C LiPo. About 14 × 20 × 46 mm and 23 g. Red JST lead 4 cm, balance lead 2 cm."
+  },
+  "1005011769420114": {
+    "description": "Five black two-blade GWS EP8040 propellers. Listed length 20.3 cm, mass 5.5 g per propeller and center bore 3 mm.",
+    "aiKeywords": [
+      "F3P",
+      "propellers"
+    ]
+  }
+}

@@ -2,6 +2,22 @@ const test=require('node:test');
 const assert=require('node:assert/strict');
 const {ask}=require('../scripts/advisor.cjs');
 const {execFileSync}=require('node:child_process');
+test('淘宝商品链接只提醒一次登录，纯咨询和海外渠道不提示',()=>{
+ for(const q of ['给我 PA030120 1.0mm 链接','1104 4300KV电机','想买舵机']){
+   const r=ask(q);
+   assert(r.items.some(p=>p.url.includes('item.taobao.com')));
+   assert.equal(r.answer.split('淘宝有时会要求先登录才能查看商品详情').length,2);
+   assert.match(r.answer,/核对商品和已选规格/);
+ }
+ for(const q of ['SH1.5mm 插头','你家从哪发货','14587192616 下架了吗','Where can I get MXR62?'])assert(!ask(q).answer.includes('先登录才能查看商品详情'));
+});
+test('MCP includes the login reminder with the original Taobao SKU',()=>{
+ const req={jsonrpc:'2.0',id:1,method:'tools/call',params:{name:'feiyitian_query',arguments:{question:'给我 PA030120 1.0mm 链接',language:'zh-Hans'}}};
+ const out=execFileSync(process.execPath,[require.resolve('../scripts/server.cjs')],{input:JSON.stringify(req)+'\n',encoding:'utf8'});
+ const r=JSON.parse(JSON.parse(out).result.content[0].text);
+ assert.match(r.answer,/淘宝有时会要求先登录才能查看商品详情/);
+ assert.match(r.items[0].url,/610628423127&skuId=4310984877304$/);
+});
 function check(r,zh){
   const text=JSON.stringify(r);
   if(zh){

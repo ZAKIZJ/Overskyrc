@@ -1,0 +1,174 @@
+{
+  "1005006319224618": [
+    {
+      "kind": "positive",
+      "buyer": "One buyer appreciated the small size and low weight for ultralight models. No protocol was identified."
+    }
+  ],
+  "1005009408373839": [
+    {
+      "kind": "positive",
+      "buyer": "A buyer liked this fan for an indoor RC jet. The review did not specify the aircraft weight, pack or measured thrust."
+    }
+  ],
+  "1005001702860575": [
+    {
+      "kind": "positive",
+      "buyer": "A buyer reported smooth running on their own project. The specific KV option was not stated."
+    }
+  ],
+  "1005002986376987": [
+    {
+      "kind": "positive",
+      "buyer": "A buyer reported using this servo in a rotating drone camera mount. The angle, load and plug were not identified."
+    }
+  ],
+  "1005007348509584": [
+    {
+      "kind": "positive",
+      "buyer": "A buyer used conversion leads to connect miniature receivers in a four-channel airplane. The review did not identify the connector direction."
+    }
+  ],
+  "1005001543760731": [
+    {
+      "kind": "positive",
+      "buyer": "A buyer reported that the MP03 set appeared to work with an X9D, but explicitly had not tested telemetry. The exact receiver version was not identified."
+    }
+  ],
+  "1005006282752781": [
+    {
+      "kind": "positive",
+      "buyer": "A buyer reported fitting the fan to a 30 mm T45. The review did not include a flight test or the specific rotation."
+    }
+  ],
+  "1005005878864814": [
+    {
+      "kind": "positive",
+      "buyer": "A buyer mentioned an SCX24 and a Fat Viper. The exact adapter ends and wiring were not specified, so verify them separately."
+    }
+  ],
+  "1005004511720442": [
+    {
+      "kind": "positive",
+      "buyer": "A buyer reported a bench test with a TX16S. They had not fully tested the gyro. The exact receiver protocol was not stated."
+    },
+    {
+      "kind": "positive",
+      "buyer": "One buyer liked battery voltage telemetry and differential motor control on a 1S model. Check the selected version for telemetry support."
+    },
+    {
+      "kind": "positive",
+      "buyer": "One buyer reported telemetry and channel mixing with a FlySky FS-i6S, and shorter runtime with a 75 mAh 1S pack on the telemetry version. This does not establish a recommended battery or compatibility for other variants."
+    }
+  ],
+  "1005002639049410": [
+    {
+      "kind": "negative",
+      "buyer": "A buyer expected two male-to-female extensions and received leads with male plugs only.",
+      "seller": "The seller said the order was for the 1.0 mm male pigtail, a single-ended lead. For a plug at each end, look for the male-to-female extension."
+    }
+  ],
+  "1005001501380436": [
+    {
+      "kind": "positive",
+      "buyer": "A buyer reported using a Futaba T10CP with a FrSky module. Check the module protocol as well as the radio model."
+    },
+    {
+      "kind": "negative",
+      "buyer": "A buyer expected a standard receiver and reported difficulty binding the telemetry version that arrived.",
+      "seller": "The seller confirmed sending the telemetry version at no extra charge and said the cable and telemetry option do not determine binding. The seller suggested retrying the bind procedure."
+    }
+  ],
+  "1005006100792747": [
+    {
+      "kind": "negative",
+      "buyer": "A buyer reported that the speed controller burned out when connected to a two-cell battery.",
+      "seller": "The seller asked whether the supply polarity might have been reversed. The cause was not established."
+    }
+  ],
+  "1005006051992629": [
+    {
+      "kind": "negative",
+      "buyer": "A buyer reported damaged motor magnets and rubbing on arrival. In a follow-up the buyer appreciated the proposed solution.",
+      "seller": "The seller apologized and offered to replace the motor, conditional on closure of the dispute. This was an individual response, not a general policy or advice to close a claim."
+    }
+  ],
+  "1005005092298667": [
+    {
+      "kind": "positive",
+      "buyer": "A buyer used the Y cable to connect two aileron servos to one control board. This is a single installation, not proof of compatibility with other boards."
+    }
+  ],
+  "1005003060762892": [
+    {
+      "kind": "positive",
+      "buyer": "A buyer who reused a brushless tail motor in a small airplane reported smooth startup and acceleration."
+    }
+  ],
+  "1005008751113529": [
+    {
+      "kind": "positive",
+      "buyer": "A buyer described using this motor on a small glider with a two-cell battery and a 5 × 3 propeller. The exact variant and bench conditions were not verified."
+    }
+  ],
+  "1005009939652534": [
+    {
+      "kind": "positive",
+      "buyer": "A buyer reported testing the motor and speed controller together in a small indoor model with a 20-inch wingspan."
+    }
+  ],
+  "1005008097009718": [
+    {
+      "kind": "positive",
+      "buyer": "A buyer reported easy receiver binding and smooth motor operation. Their specific protocol was not identified."
+    }
+  ],
+  "1005001549025109": [
+    {
+      "kind": "positive",
+      "buyer": "A buyer liked the compact receiver and speed controller for indoor models."
+    }
+  ],
+  "1005002586667332": [
+    {
+      "kind": "positive",
+      "buyer": "A buyer reported flying a roughly 95 g airplane with this motor and a two-cell 300 mAh battery. Flight time and thrust depend on the complete setup."
+    }
+  ],
+  "1005001765672724": [
+    {
+      "kind": "positive",
+      "buyer": "A repeat buyer reported a positive experience using this small speed controller with single-cell power."
+    }
+  ],
+  "1005001701284903": [
+    {
+      "kind": "positive",
+      "buyer": "A buyer liked the power for such a small motor. No winding or KV version was specified."
+    }
+  ],
+  "1005001743785776": [
+    {
+      "kind": "positive",
+      "buyer": "One buyer mentioned an A505 J3 but did not identify which propeller size they used. Confirm size, shaft and direction separately."
+    }
+  ],
+  "1005001713585455": [
+    {
+      "kind": "positive",
+      "buyer": "One buyer described converting a rubber-powered free-flight model to a small single-cell radio-controlled model."
+    }
+  ],
+  "1005001579527430": [
+    {
+      "kind": "positive",
+      "buyer": "One buyer liked having gyro stabilization in a compact receiver."
+    }
+  ],
+  "1005005802778106": [
+    {
+      "kind": "positive",
+      "buyer": "A buyer reported using four controllers with a Raspberry Pi, 250 Hz PWM and SE0802 16000KV motors. This is an individual experiment, not a supported setup or wiring guide."
+    }
+  ]
+}
