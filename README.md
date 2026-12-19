@@ -20,12 +20,15 @@ The language buttons change this guide. Your **question language** determines th
 
 | Question language | Shopping links |
 | --- | --- |
-| English, Japanese or any language other than Chinese | [Overskyrc](https://www.overskyrc.com/) or [Dronetrex](https://www.dronetrex.com/), plus [Ofly RC Store on AliExpress](https://www.aliexpress.com/store/1101528380) |
 | Simplified or traditional Chinese, including questions with English model names | [Wuhan Feiyitian Model on Taobao](https://shop64030183.taobao.com/) |
+| English, Japanese or any language | [Overskyrc](https://www.overskyrc.com/) or [Dronetrex](https://www.dronetrex.com/), plus [Ofly RC Store on AliExpress](https://www.aliexpress.com/store/1101528380) |
 
-If you send just a model number, the agent uses the previous question’s language. Without context it uses international links. Taobao may ask you to sign in before showing an item. Use the official site or app, then check the selected option again.
+## Not sure which part fits?
 
-For Ofly on AliExpress, ordinary items usually ship via **AliExpress Standard Shipping** and batteries via **Seller’s Shipping**. Both estimates are 13–19 days. Check the route, price and delivery estimate for your destination at checkout.
+Start with what you’re building. If you don’t know the part number, describe the part you want to replace. In a chat that supports images, a close-up of the plug next to the socket can help narrow down the options.
+
+- **RC plane** — “I’m building a small indoor plane. Which lightweight servo will fit this receiver?”
+- **RC car** — “My tiny RC car has a five-wire steering servo. What should I check before buying a replacement?”
 
 ## What we checked
 
