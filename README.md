@@ -2,7 +2,7 @@
 
 [![中文](docs/zh.svg)](README.zh-CN.md)
 
-Overskyrc helps you choose parts for an RC aircraft. Describe what you’re building, which parts you already have and what you need to connect. The assistant can compare plugs, check a receiver protocol, show a labeled product photo and link to the matching store option.
+Overskyrc helps you choose parts for your RC plane or car. Tell the assistant what you’re building and which parts you already have. It can compare options, show a labeled product photo and help you find the right listing.
 
 **[Download Overskyrc v1.5.0](https://github.com/ZAKIZJ/Overskyrc/releases/download/v1.5.0/Overskyrc-1.5.0.zip)** · [AliExpress catalog](references/ofly.md) · [Independent stores](references/international.md) · [Skill instructions](SKILL.md)
 
@@ -30,11 +30,24 @@ Start with what you’re building. If you don’t know the part number, describe
 - **RC plane** — “I’m building a small indoor plane. Which lightweight servo will fit this receiver?”
 - **RC car** — “My tiny RC car has a five-wire steering servo. What should I check before buying a replacement?”
 
-## What we checked
+## RC aircraft and car parts
 
-- **AliExpress** covers 183 products and 888 variants. The intended option was selected for 845 links, including one that needed a refresh. We disabled 21 sold-out links that switched to another option. A further 22 could not be confirmed for the test destination. The seven existing independent product pages are unchanged.
-- **Taobao** covers 407 searchable products and two delisting notices. The desktop check confirmed 1,503 variant links. Another 44 unavailable options lead only to the product page. Seven single-option items have no variant ID. The catalog snapshot is from December 13, 2026, with desktop checks through December 19, 2026.
-- **Product evidence** includes seller descriptions, annotated images and selected buyer feedback. A scale photo shows one sample. AI summaries help locate information and flag conflicts. A selected link does not verify physical compatibility, stock or current pricing.
+We specialize in small RC aircraft and also carry selected parts for RC cars. The range varies by store.
+
+| What you’re working on | Parts you can ask about |
+| --- | --- |
+| Controlling and stabilizing a plane | Micro digital servos, linear servos, receivers with built-in stabilization and transmitter modules |
+| Powering a plane | Brushed and brushless motors, speed controllers (ESCs), gearboxes, propellers and electric ducted fans |
+| Steering a car | Micro steering servos, metal-gear servos and low-profile servos for tight spaces |
+| Driving a small RC car | Miniature receivers, receivers with built-in speed controllers and reversible controllers for brushed or brushless motors |
+| Connecting and powering components | Plugs, adapters, servo extensions, Y cables, LiPo batteries and chargers |
+
+## How can Overskyrc help?
+
+- **Choose a replacement.** Compare the old servo’s dimensions, mounting holes, plug and wire count with the available options. A photo of the label can help identify the version.
+- **Match parts you already own.** Check whether your radio and receiver use the same protocol, or which propeller bore fits your motor shaft.
+- **Compare packages.** Find out whether a motor comes with a controller, propeller or mount, and which parts you would need to buy separately.
+- **Pick the right store option.** When there’s a clear match, the assistant gives you the option name and a purchase link. If two options look alike, it points out what to check before ordering.
 
 ## Optional local lookup and MCP
 
