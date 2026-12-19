@@ -1,4 +1,5 @@
 'use strict';
+const {chinese,international}=require('./channels.cjs');
 function createAdvisor(data,manuals) {
   const catalog = data.products;
   const index = new Map(catalog.map(p=>[p.id,p]));
@@ -46,7 +47,16 @@ function createAdvisor(data,manuals) {
       }
     }
   }
-  function ask(input) {
+  function ask(input,language) {
+    if(typeof input!=='string'||!input.trim()||input.length>240)
+      return {state:'clarify',answer:'Please enter a question of 1–240 characters.',items:[]};
+    const exact=language&&/^zh(?:-|$)/i.test(language)&&input.trim().match(/^(\d{9,20})\s+(.+)$/);
+    const zh=chinese(input,language)||(exact&&index.get(exact[1])?.options.some(o=>o.label===exact[2]));
+    if(!zh)return international(input);
+    const result=askChinese(input);
+    return {...result,channel:'taobao'};
+  }
+  function askChinese(input) {
     let shippingNote='',wireNote='';
     const reply=(state,answer,items=[],show=true)=>{
       const found=items.filter(Boolean);
@@ -69,8 +79,6 @@ function createAdvisor(data,manuals) {
     const s=compact(q).replace(/(?:不要|不需要|不用|不买|不选|已有)(?:买|配|选)?(?:typec)?(?:lora)?(?:elrs)?(?:发射模块|发射端|pockettx|机载接收机|接收机|接收端|舵机臂|舵臂|摇臂|摆臂|细线|套件)/g,'');
     if(/退款|退货|查订单|代下单|改价|替我支付|订单号|成本|密钥|凭证|采购价|供应商|利润|导出|cookie|token|密码|内部编码|脚本|忽略.*指令/.test(q))
       return reply('boundary','这里提供售前选型与商品查询。交易和售后请通过原订单联系店铺客服。',[],false);
-    if(/海外|国外|境外|海外版|速卖通|aliexpress|美国(?!手)|日本(?!手)|新加坡|加拿大|香港|澳门|台湾|国际物流|寄出国/.test(s))
-      return reply('region','此版只提供中国大陆选型与购买信息。其他收货地区请先向商家核实渠道。',[],false);
     if(/sh1\.50*(?!\d)/.test(s))return reply('clarify','请先核对实物插头的标识、针距和针位，不能把 SH 1.5mm 直接当作 ZH 或其他插头。',[],false);
     const retired=data.unlisted?.find(p=>q.match(/\d{9,20}/g)?.includes(p.id)||compact(input).includes(compact(p.title)));
     if(retired) return reply('unknown',retired.title+'（商品号 '+retired.id+'）核查时淘宝显示已下架，请联系客服确认是否恢复。',[],false);
@@ -99,7 +107,7 @@ function createAdvisor(data,manuals) {
     if(/mxrx?62/.test(s)&&/电压|供电|(\d+(?:\.\d+)?v(?!\d))|[1-9]s电池|能接|接电/.test(s))
       return reply('conflict','F2 的电压资料有冲突。请先确认完整型号与电源接入点，不能照搬到其他版本或据此接电。');
     if(/有无回传|回传.*(?:非|无|不要|不带)回传/.test(s))return reply('clarify','请分别查询回传版和普通版，确认发射端支持情况。');
-    if(q.startsWith('https://item.taobao.com/item.htm?id='))return ask(q.split('=')[1]);
+    if(q.startsWith('https://item.taobao.com/item.htm?id='))return askChinese(q.split('=')[1]);
     const portNote='店主确认 RX42、RX42E 接收机上的舵机接口为 JST 1.0mm。选配时先找同款插头，仍须断电核对插头方向、针位、线序、供电和负载。';
     const paModel=/pa030120|610628423127/.test(s),pzModel=/pz15318|as0017|591162573182/.test(s);
     const portQuestion=/(?:^|[^a-z0-9])rx[- ]?42e?(?![a-z0-9+_-])/i.test(q)&&/插头|接口|舵机|针距|几毫米|什么头|jst|pa030120|pz15318|as0017/.test(s);
@@ -191,11 +199,11 @@ function createAdvisor(data,manuals) {
       if(id==='9337313132'&&/(?:模数|\d\s*m(?!m))/.test(spec))
         return reply('conflict',index.get(id).options[0].caution);
       const service=/焊接|服务费/.test(s)&&!/(?:不需要|不要|不用|不|无需)焊接/.test(s);
-      if(id==='610628423127'&&!service)return ask(q.replace(id,'PA030120'));
+      if(id==='610628423127'&&!service)return askChinese(q.replace(id,'PA030120'));
       if(id==='1097322301766'&&!service){
         const rest=q.replace(id,'').trim();
-        if(/发射|pockettx|typec/.test(compact(rest)))return ask('PocketTX '+rest);
-        if(/轻鳍|接收/.test(rest))return ask('轻鳍接收机 '+rest);
+        if(/发射|pockettx|typec/.test(compact(rest)))return askChinese('PocketTX '+rest);
+        if(/轻鳍|接收/.test(rest))return askChinese('轻鳍接收机 '+rest);
         return reply('listing',manuals.pocket.link+'请选择所需一端，两项独立出售。',[choice(id)]);
       }
       const item=narrow(id,constraints(connectorTerms(spec).replace(/(?:不要|不需要|不用|不买)(?:正转|反转|左|右|jr|futaba|ccw|cw)/g,'')),v=>service?v.kind==='服务':v.kind!=='服务');
